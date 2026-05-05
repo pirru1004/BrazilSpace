@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AEB & INPE: Brazil's Guardians from Space</title>
+    <meta name="description" content="Explore Brazil's space agency AEB and research institute INPE, featuring the CBERS, Amazonia-1, and DETER programs.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;700&family=Space+Grotesk:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="hero">
+        <div class="hero-overlay"></div>
+        <img src="hero.png" alt="Brazil Space Agency Hero" id="hero-img">
+        <div class="hero-content">
+            <h1 id="main-title">AEB & INPE</h1>
+            <p class="subtitle">Guarding the Earth from the Brazilian Frontier</p>
+            <div class="agency-badges">
+                <span class="badge">Agência Espacial Brasileira</span>
+                <span class="badge">Instituto Nacional de Pesquisas Espaciais</span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="overview" class="glass-section">
+            <div class="container">
+                <h2>Institutional Foundation</h2>
+                <div class="grid-2">
+                    <div class="card info-card">
+                        <h3>AEB</h3>
+                        <p class="stat">Founded: 1994</p>
+                        <p>The civilian authority responsible for Brazil's national space policy. AEB coordinates the Brazilian Space Program (PEB).</p>
+                    </div>
+                    <div class="card info-card">
+                        <h3>INPE</h3>
+                        <p class="stat">Founded: 1971</p>
+                        <p>The technical heart of Brazilian space research. INPE is responsible for satellite development, meteorological research, and environmental monitoring.</p>
+                    </div>
+                </div>
+                
+                <div class="table-container">
+                    <table class="comparison-table">
+                        <thead>
+                            <tr>
+                                <th>Characteristic</th>
+                                <th>AEB (Brazilian Space Agency)</th>
+                                <th>INPE (National Institute for Space Research)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Role</strong></td>
+                                <td>Political and Coordinating Authority.</td>
+                                <td>Center of Technical and Scientific Excellence.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Focus</strong></td>
+                                <td>Defines the National Space Policy and coordinates all actors in the system.</td>
+                                <td>Executes satellite development, climate research, and environmental monitoring.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Profile</strong></td>
+                                <td>Administrative, diplomatic (international agreements), and strategic.</td>
+                                <td>Laboratories, engineers, scientists, and tracking stations.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <section id="satellites">
+            <div class="container">
+                <h2 class="section-title">Flagship Earth Observation Fleet</h2>
+                
+                <div class="feature-block right">
+                    <div class="feature-image">
+                        <img src="cbers.png" alt="CBERS-4A Satellite">
+                    </div>
+                    <div class="feature-text">
+                        <h3>CBERS Series</h3>
+                        <p class="tagline">The China-Brazil Earth Resources Satellite</p>
+                        <p>A historic partnership between Brazil and China. The latest iteration, <strong>CBERS-4A</strong>, provides high-resolution imagery for agriculture and urban planning.</p>
+                        <ul class="specs">
+                            <li><strong>WPM Sensor:</strong> 2m Spatial Resolution</li>
+                            <li><strong>Mission:</strong> Resource management & environmental monitoring</li>
+                            <li><strong>Cooperation:</strong> Since 1988</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="feature-block left">
+                    <div class="feature-image">
+                        <img src="amazonia_1.png" alt="Amazonia-1 Satellite">
+                    </div>
+                    <div class="feature-text">
+                        <h3>Amazonia-1</h3>
+                        <p class="tagline">Brazil's Sovereign Eye</p>
+                        <p>The first Earth Observation satellite 100% designed, integrated, and operated by Brazil. Launched in 2021, it is the cornerstone of Brazil's modern space autonomy.</p>
+                        <ul class="specs">
+                            <li><strong>WFI Sensor:</strong> 64m Spatial Resolution</li>
+                            <li><strong>Revisit Time:</strong> 5 Days</li>
+                            <li><strong>Platform:</strong> Multi-Mission Platform (MMP)</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="feature-block right">
+                    <div class="feature-image">
+                        <img src="deter.png" alt="DETER Command Center">
+                    </div>
+                    <div class="feature-text">
+                        <h3>DETER Program</h3>
+                        <p class="tagline">Real-Time Deforestation Detection</p>
+                        <p>A revolutionary alert system that uses satellite data to identify forest clearing as it happens. DETER enables rapid environmental law enforcement in the Amazon.</p>
+                        <ul class="specs">
+                            <li><strong>Capability:</strong> Detects 3-hectare clearings</li>
+                            <li><strong>Output:</strong> Daily deforestation alerts</li>
+                            <li><strong>Users:</strong> IBAMA & Environmental Agencies</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="data-access" class="accent-section">
+            <div class="container">
+                <h2>A Pioneer in Open Data</h2>
+                <div class="data-grid">
+                    <div class="data-text">
+                        <p>Brazil was a global pioneer in the <strong>Free & Open Data</strong> movement. Since 2004, INPE has provided CBERS imagery at no cost, a policy that set the stage for NASA's Landsat open-access shift in 2008.</p>
+                        <a href="http://www.dgi.inpe.br/catalogo/" class="btn">Access the Image Catalog</a>
+                    </div>
+                    <div class="data-icon">
+                        <div class="orbit-animation">
+                            <div class="earth"></div>
+                            <div class="sat-orbit"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="fun-fact" class="glass-section">
+            <div class="container">
+                <h2 class="section-title">5 Interesting Facts & Capabilities</h2>
+                <div class="facts-grid">
+                    <div class="highlight-box">
+                        <h3>1. The Sentinel of the Amazon</h3>
+                        <p>Brazil's <strong>DETER</strong> and <strong>PRODES</strong> programs form a legally robust national forest monitoring system. The satellite data is so precise it is used as direct legal evidence in Brazilian courts.</p>
+                    </div>
+                    <div class="highlight-box">
+                        <h3>2. Equatorial Launch Advantage</h3>
+                        <p>The <strong>Alcântara Launch Center</strong> is just 2.3° south of the equator, providing a massive rotational boost that saves up to 30% in rocket fuel for equatorial orbits.</p>
+                    </div>
+                    <div class="highlight-box">
+                        <h3>3. The Multi-Mission Platform</h3>
+                        <p><strong>Amazônia-1</strong> is built upon the MMP, a standardized modular satellite bus developed by INPE, allowing Brazil to drastically reduce the cost of future space missions.</p>
+                    </div>
+                    <div class="highlight-box">
+                        <h3>4. South Atlantic Anomaly</h3>
+                        <p>Because the inner Van Allen radiation belt dips closest to Earth directly over Brazil, INPE is a global leader in researching this anomaly to protect global spacecraft from radiation.</p>
+                    </div>
+                    <div class="highlight-box">
+                        <h3>5. Pioneering Open Data</h3>
+                        <p>In 2004, Brazil made CBERS imagery <strong>completely free</strong>, a trailblazing move that predated NASA's open-access decision for Landsat by four years.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Brazilian Space Agency Research | Class Expert Report</p>
+            <p class="references">Sources: INPE, AEB, USGS, CEOS Database</p>
+        </div>
+    </footer>
+</body>
+</html>
